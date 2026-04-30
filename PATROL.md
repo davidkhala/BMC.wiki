@@ -4,3 +4,5 @@ A long‑standing monitoring agent framework. It provides:
 - Knowledge Modules (KMs) — plugin modules for OS, DB, middleware, cloud, hardware, etc.
 - Event and metric collection
 - Integration with **TrueSight** and **BMC Helix Operations Management**
+
+# PATROL Script Language (PSL)
