@@ -1,4 +1,4 @@
-monitoring, event process, AIOps
+# TrueSight
 
 ```mermaid
 flowchart LR
@@ -47,3 +47,11 @@ flowchart LR
 
 
 ```
+
+## TrueSight Infrastructure Management (TSIM)
+事件管理、性能管理、拓扑、告警
+
+## TrueSight Operations Management (TSOM)
+AIOps、异常检测、噪声抑制、RCA
+## TrueSight Capacity Optimization (TSCO)
+容量规划、预测、资源分析
